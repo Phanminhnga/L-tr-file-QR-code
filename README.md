@@ -1,0 +1,2 @@
+# L-tr-file-QR-code
+HƯỚNG DẪN CHI TIẾT: ĐƯA WEBSITE QR CODE STUDIO LÊN GITHUB PAGES
